@@ -1,1 +1,6 @@
-data/
+# The Met file is too large for GitHub (~341 MB); it is downloaded from Box by scripts/download_data.py
+data/MetObjects.csv
+
+# Local Python environment
+.venv/
+__pycache__/
