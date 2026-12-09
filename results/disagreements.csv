@@ -1,0 +1,11 @@
+field,museums,artists_compared,artists_disagree,pct_disagree
+birth_year,birth_year_met vs birth_year_moma,3072,47,1.5
+birth_year,birth_year_met vs birth_year_nga,6658,812,12.2
+birth_year,birth_year_moma vs birth_year_nga,2514,60,2.4
+death_year,death_year_met vs death_year_moma,2074,74,3.6
+death_year,death_year_met vs death_year_nga,6084,693,11.4
+death_year,death_year_moma vs death_year_nga,1748,89,5.1
+nationality,nationality_met vs nationality_moma,3059,193,6.3
+nationality,nationality_met vs nationality_nga,6641,515,7.8
+nationality,nationality_moma vs nationality_nga,2515,133,5.3
+gender,gender_met vs gender_moma,510,11,2.2
