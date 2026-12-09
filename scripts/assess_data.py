@@ -23,6 +23,7 @@ fields = ['name', 'nationality', 'gender', 'birth_year', 'death_year', 'wikidata
 met = met[fields].dropna(subset=['name']).fillna("")
 met = met.apply(lambda col: col.str.split("|")).explode(fields)
 met = met.apply(lambda col: col.str.strip()).replace("", None)
+met = met.replace({"ulan": "(not assigned)"}, None)  # the Met writes "(not assigned)" instead of leaving it blank
 met = met.drop_duplicates(subset='name')
 
 #replacing the 0s and nationality unknown in MoMA and making them blank
