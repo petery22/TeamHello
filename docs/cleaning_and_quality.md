@@ -25,10 +25,10 @@ For completeness, the table below shows the percentage of cleaned artists record
 | Birth year | 74.9% | 78.7% | 87.6% |
 | Death year | 68.8% | 37.5% | 75.5% |
 | Wikidata ID | 32.8% | 20.3% | 57.0% |
-| ULAN ID | 26.1% | 18.4% | 51.2% |
+| ULAN ID | 26.2% | 18.4% | 51.2% |
 | Any ID | 35.5% | 20.5% | 65.6% |
 
-NGA is the most complete out of the three sources and MoMA has the fewest identifiers. Gender can only be studied with MoMA because NGA has no gender field and the Met records only “Female”, which leaves every other artist blank. The low “Death year” figure from MoMA makes sense because many of the artists observed are still alive. In the raw data, some missing values were hidden, like MoMA writing 0 for unknown years, and the Met writes 9999 for companies still in business and "(not assigned)" for missing ULAN IDs. Counting these as missing lowered the Met's raw ULAN coverage from 35.1% to 26.1%. 
+NGA is the most complete out of the three sources and MoMA has the fewest identifiers. Gender can only be studied with MoMA because NGA has no gender field and the Met records only “Female”, which leaves every other artist blank. The low “Death year” figure from MoMA makes sense because many of the artists observed are still alive. In the raw data, some missing values were hidden, like MoMA writing 0 for unknown years, and the Met writes 9999 for companies still in business and "(not assigned)" for missing ULAN IDs. Counting these as missing lowered the Met's raw ULAN coverage from 35.1% to 26.2%. 
 
 For accuracy, we found a few likely errors that decrease pre-integration accuracy.
 - 3,114 Met artists (also 88 NGA artists and 1 MoMA artist) have a life span of exactly 100 years starting on a round century, which are perceived to be placeholder dates instead of real and accurate dates. 
