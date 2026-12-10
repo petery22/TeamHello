@@ -1,0 +1,24 @@
+{
+    "@context": "https://schema.org",
+    "@type": "Dataset",
+    "name": "Linking Artist Records Across Three U.S. Museum Collections",
+    "description": "Cleaned and integrated artist records from the Metropolitan Museum of Art, the Museum of Modern Art, and the National Gallery of Art, matched across museums using Wikidata and ULAN IDs and artist names. Created for IS 477 at the University of Illinois Urbana-Champaign.",
+    "url": "https://github.com/petery22/TeamHello",
+    "datePublished": "2026-12-09",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "creator": [
+      { "@type": "Person", "name": "Andy McCann" },
+      { "@type": "Person", "name": "Rob Vieira" },
+      { "@type": "Person", "name": "Peter Youn" }
+    ],
+    "keywords": ["museum collections", "artists", "data integration", "record linkage", "data quality", "Wikidata", "ULAN"],
+    "isBasedOn": [
+      { "@type": "Dataset", "name": "The Metropolitan Museum of Art Open Access CSV", "url": "https://github.com/metmuseum/openaccess" },
+      { "@type": "Dataset", "name": "The Museum of Modern Art (MoMA) Collection", "url": "https://github.com/MuseumofModernArt/collection" },
+      { "@type": "Dataset", "name": "National Gallery of Art Open Data Program", "url": "https://github.com/NationalGalleryOfArt/opendata" }
+    ],
+    "distribution": [
+      { "@type": "DataDownload", "name": "artists_clean.csv", "encodingFormat": "text/csv", "contentUrl": "https://github.com/petery22/TeamHello/blob/main/clean/artists_clean.csv" },
+      { "@type": "DataDownload", "name": "artists_merged.csv", "encodingFormat": "text/csv", "contentUrl": "https://github.com/petery22/TeamHello/blob/main/clean/artists_merged.csv" }
+    ]
+  }
